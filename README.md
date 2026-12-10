@@ -1,6 +1,6 @@
+<!--
 ## Hi there 👋
 
-<!--
 **cicingik/cicingik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img alt="git hug github ???" src="https://github.com/cicingik/cicingik/blob/main/images.jpg?raw=true" width="100%">
